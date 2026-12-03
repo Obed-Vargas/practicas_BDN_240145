@@ -15,11 +15,27 @@
 .prior{margin:35px 0 0 55px;background:#fff;border:1px dashed #cbd8d0;border-radius:14px;padding:17px 19px;display:flex;align-items:center;gap:15px}.prior .badge{background:#f2f3ed;color:#777349;border-radius:9px;padding:9px 10px;font-size:10px;font-weight:850;white-space:nowrap}.prior strong{font-size:12px}.prior p{font-size:11px;color:var(--muted);margin:4px 0 0;line-height:1.5}.footer{border-top:1px solid var(--line);text-align:center;padding:20px 10px;color:#8a9790;font-size:10px;line-height:1.6}.toTop{position:fixed;bottom:20px;right:20px;background:white;border:1px solid var(--line);color:var(--green-dark);box-shadow:var(--shadow);border-radius:11px;padding:10px 12px;text-decoration:none;font-size:11px;font-weight:800}
 @media(max-width:760px){.wrap{padding:0 17px}.hero-inner{padding-top:48px;padding-bottom:57px}.toolbar{align-items:flex-start;flex-direction:column}.filters{width:100%}.filter{padding:8px 11px}.events{grid-template-columns:1fr;margin-left:0}.dayhead .line{display:none}.photo{height:230px}.prior{margin-left:0;align-items:flex-start;flex-wrap:wrap}.intro{align-items:flex-start;flex-direction:column}.intro .count{white-space:normal}}
 @media print{body{background:#fff}.topbar,.filters,.toTop,.zoom{display:none!important}.hero{background:#fff;color:var(--ink)}.hero p,.eyebrow{color:#52625a}.hero h1 span{color:var(--green)}.hero-inner{padding:24px 0}.intro{margin-top:0}.event{break-inside:avoid;box-shadow:none}.photo{height:155px}.day[hidden],.event[hidden]{display:block!important}.events{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
+/* Ajustes visuales: paleta verde y acabado minimalista */
+:root{--green:#176b4e;--green-dark:#0d4938;--green-pale:#e4f4e8;--paper:#f2f8f3;--line:#dcebe0;--shadow:0 14px 38px rgba(13,73,56,.09)}
+.topbar{background:rgba(255,255,255,.94);backdrop-filter:blur(12px)}
+.mark{background:linear-gradient(145deg,#3a9b68,#0d4938);box-shadow:0 5px 14px rgba(13,73,56,.24)}
+.hero{background:radial-gradient(ellipse at 82% 5%,rgba(126,203,151,.25),transparent 34%),linear-gradient(115deg,#0b382c 0%,#10583e 50%,#287f52 100%)}
+.hero:after{border-color:#d8f3df30;box-shadow:0 0 0 55px #d8f3df0b,0 0 0 110px #d8f3df08}
+.hero h1 span{color:#c9f2cf}
+.chips span{border-color:#d5f0dd66;background:linear-gradient(135deg,#ffffff1a,#b9e6c31a);box-shadow:inset 0 1px #ffffff20;backdrop-filter:blur(8px)}
+.chips span:last-child{border-color:#b8e7c7a6;background:#b8e7c724;color:#e3f8e9}
+.intro,.event{box-shadow:0 10px 30px rgba(23,76,54,.055)}
+.intro{border-color:#dce9e0}
+.filter:hover,.filter.active{background:linear-gradient(135deg,#287f52,#0d4938);border-color:#17624f;box-shadow:0 5px 14px rgba(13,73,56,.22)}
+.daynum{background:linear-gradient(145deg,#e8f7e9,#c9ebd0);color:#176b4e}
+.event{transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.event:hover{border-color:#c8e3d0;box-shadow:0 16px 36px rgba(23,76,54,.11)}
+.kind{background:#dff1e3;color:#0d4938}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}</style>
 </head>
 <body id="top">
 <header class="topbar"><div class="wrap brand"><span class="mark">N</span><div>Congreso NEXT <small>UTXJ · 2026</small></div></div></header>
-<section class="hero"><div class="wrap hero-inner"><div class="eyebrow">Bitácora visual · 23 al 27 de noviembre</div><h1>Mi recorrido por <span>NEXT 2026</span></h1><p>Una semana de ideas sobre inteligencia artificial, salud, ciberseguridad, desarrollo personal e innovación. Aquí están las actividades en el mismo orden de la bitácora, acompañadas por sus imágenes.</p><div class="chips"><span>Obed Vargas Luna</span><span>Ingeniería en TI e Innovación Digital</span><span>Matrícula 240145</span></div></div></section>
+<section class="hero"><div class="wrap hero-inner"><div class="eyebrow">Bitácora visual · 23 al 27 de noviembre</div><h1>Mi recorrido por <span>NEXT 2026</span></h1><p>Una semana de ideas sobre inteligencia artificial, salud, ciberseguridad, desarrollo personal e innovación. Aquí están las actividades en el mismo orden de la bitácora, acompañadas por sus imágenes.</p><div class="chips"><span>Obed Vargas Luna</span><span>Ingeniería en Tecnologías de la Información e Innovación Digital</span><span>División de Carrera Área Tecnologías de la Información</span><span>Matrícula 240145</span><span>ID de Acceso C41298A3</span></div></div></section>
 <main class="wrap main"><div class="intro"><span><strong>Un registro en orden.</strong> Las imágenes siguen la numeración de cada conferencia en el README. Selecciona una imagen para abrirla en tamaño completo.</span><span class="count">23 actividades · 5 jornadas</span></div>
 <div class="toolbar"><div><div class="kicker">Programa académico</div><h2>La semana, día por día</h2><p>Filtra por jornada para recorrer las actividades.</p></div><nav class="filters" aria-label="Filtrar por día"><button class="filter active" data-filter="all" aria-pressed="true">Toda la semana</button><button class="filter" data-filter="lunes" aria-pressed="false">Lunes</button><button class="filter" data-filter="martes" aria-pressed="false">Martes</button><button class="filter" data-filter="miercoles" aria-pressed="false">Miércoles</button><button class="filter" data-filter="jueves" aria-pressed="false">Jueves</button><button class="filter" data-filter="viernes" aria-pressed="false">Viernes</button></nav></div>
 <div id="timeline"></div>
