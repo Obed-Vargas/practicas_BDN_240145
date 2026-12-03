@@ -1,9 +1,9 @@
-# Práctica 03 - Manipulación de Datos en Conexiones Remotas a Bases de Datos Relacionales
+# Práctica 04 - Procesos de simulación de compra
 
-## Enlaces de git pages
-Diccionario de datos: https://obed-vargas.github.io/practicas_BDN_240145/Practicas03/index.html?check=202611121100
+## Enlaces de GitHub Pages
+Diccionario de datos: https://obed-vargas.github.io/practicas_BDN_240145/Practica04/index.html
 
-Diagrama entidad-relación: https://obed-vargas.github.io/practicas_BDN_240145/Practicas03/relaciones-respaldo5.html?check=202611121100
+Diagrama entidad-relación: https://obed-vargas.github.io/practicas_BDN_240145/Practica04/relaciones-respaldo5.html
 
 ---
 
