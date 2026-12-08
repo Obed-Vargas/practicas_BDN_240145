@@ -2,10 +2,7 @@
 
 Resumen completo del itinerario programado y registro de asistencia del **2° Congreso NEXT 2026** de la Universidad Tecnológica de Xicotepec de Juárez (UTXJ).
 
-## Versiones disponibles del recorrido
-
-- [Ver recorrido visual con conclusiones y puntos de interés](https://obed-vargas.github.io/practicas_BDN_240145/CongresoNEXT26/Recorrido_NEXT_2026.html)
-- [Abrir la línea de tiempo interactiva](https://obed-vargas.github.io/practicas_BDN_240145/CongresoNEXT26/Linea_de_Tiempo_NEXT_2026_Interactiva.html)
+[Ver Recorrido NEXT 2026](https://obed-vargas.github.io/practicas_BDN_240145/CongresoNEXT26/Recorrido_NEXT_2026.html)
 
 ## Datos del Participante
 - **Titular:** Obed Vargas Luna
